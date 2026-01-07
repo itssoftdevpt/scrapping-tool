@@ -1,0 +1,17 @@
+user_agent: ScrapeIndexerBot/1.0
+respect_robots: true
+max_depth: 2
+concurrency: 4
+per_domain_delay: 1.0
+max_retries: 3
+backoff_factor: 0.5
+timeout_seconds: 15.0
+output_jsonl: output/chunks.jsonl
+output_sqlite: output/chunks.db
+chunk_max_chars: 2000
+chunk_overlap_chars: 200
+vector_backend: chroma
+vector_collection: scraped_chunks
+embedding_backend: sentence-transformers
+embedding_model: all-MiniLM-L6-v2
+log_level: INFO
